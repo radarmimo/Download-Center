@@ -1,0 +1,64 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "RadarMIMO Resource",
+  "type": "object",
+  "required": [
+    "id",
+    "title",
+    "kind",
+    "source_path",
+    "summary",
+    "licensing"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+    },
+    "title": {
+      "type": "string"
+    },
+    "kind": {
+      "type": "string"
+    },
+    "source_path": {
+      "type": "string"
+    },
+    "summary": {
+      "type": "string"
+    },
+    "research_directions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "technologies": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "resource_types": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "requirements": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "usage": {
+      "type": "string"
+    },
+    "publication": {
+      "type": "string"
+    },
+    "licensing": {
+      "type": "object"
+    }
+  }
+}

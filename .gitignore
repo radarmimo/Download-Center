@@ -1,0 +1,14 @@
+# Python generated files
+__pycache__/
+*.py[cod]
+*.log
+.venv/
+venv/
+.env
+
+# IDE files
+.idea/
+.vscode/
+
+# Generated resource packages
+/dist/

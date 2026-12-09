@@ -1,0 +1,22 @@
+{
+  "id": "unique-project-slug",
+  "title": "Project title",
+  "summary": "Short plain-language description.",
+  "project_type": "research-project | prototype | instrument | application",
+  "research_directions": [
+    "Waveform design"
+  ],
+  "technologies": [
+    "MATLAB",
+    "Python",
+    "PCB"
+  ],
+  "status": "prototype | research | validated | archived",
+  "resource_ids": [
+    "resource-slug"
+  ],
+  "related_publications": [],
+  "contributors": [],
+  "website_url": "",
+  "contact": ""
+}

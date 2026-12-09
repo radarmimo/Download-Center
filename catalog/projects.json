@@ -1,0 +1,223 @@
+{
+  "catalogue_version": "1.0.0",
+  "projects": [
+    {
+      "id": "coordinate-descent-framework-for-low-psl-isl-sequence-design",
+      "title": "Coordinate-Descent Framework for Low-PSL/ISL Sequence Design",
+      "summary": "MATLAB implementation of coordinate-descent methods for designing constant-modulus and discrete-phase sequences with low peak and integrated sidelobes.",
+      "project_type": "research-software",
+      "research_directions": [
+        "Radar waveform design",
+        "Sequence design",
+        "Radar signal processing"
+      ],
+      "technologies": [
+        "MATLAB"
+      ],
+      "resource_ids": [
+        "coordinate-descent-framework-for-low-psl-isl-sequence-design"
+      ],
+      "status": "published-resource; technical validation and rights review may still be required"
+    },
+    {
+      "id": "antenna-array-and-waveform-design-for-4d-imaging-mmwave-mimo-radar-sensors",
+      "title": "Antenna Array and Waveform Design for 4D-Imaging mmWave MIMO Radar Sensors",
+      "summary": "MATLAB functions for antenna-array and waveform design for 4D imaging using mmWave MIMO radar sensors.",
+      "project_type": "research-software",
+      "research_directions": [
+        "MIMO and 4D imaging",
+        "Waveform design",
+        "Antenna arrays",
+        "mmWave radar"
+      ],
+      "technologies": [
+        "MATLAB",
+        "mmWave MIMO radar (application domain)"
+      ],
+      "resource_ids": [
+        "antenna-array-and-waveform-design-for-4d-imaging-mmwave-mimo-radar-sensors"
+      ],
+      "status": "published-resource; technical validation and rights review may still be required"
+    },
+    {
+      "id": "beampattern-shaping-in-4d-imaging-automotive-mimo-radars",
+      "title": "Beampattern Shaping in 4D-Imaging Automotive MIMO Radars",
+      "summary": "MATLAB code for simulating and evaluating beampattern-shaping methods in automotive MIMO radar systems for 4D imaging, including reproduction of paper results and figures.",
+      "project_type": "research-software",
+      "research_directions": [
+        "MIMO and 4D imaging",
+        "Automotive radar",
+        "Beampattern design"
+      ],
+      "technologies": [
+        "MATLAB",
+        "MIMO radar"
+      ],
+      "resource_ids": [
+        "beampattern-shaping-in-4d-imaging-automotive-mimo-radars"
+      ],
+      "status": "published-resource; technical validation and rights review may still be required"
+    },
+    {
+      "id": "designing-interference-immune-doppler-tolerant-waveforms-for-radar-systems",
+      "title": "Designing Interference-Immune Doppler-Tolerant Waveforms for Radar Systems",
+      "summary": "MATLAB implementation of a majorization-minimization waveform design method combining Doppler tolerance with interference-immune properties, using PSL/ISL cost functions.",
+      "project_type": "research-software",
+      "research_directions": [
+        "Waveform design",
+        "Doppler-tolerant radar",
+        "Interference mitigation"
+      ],
+      "technologies": [
+        "MATLAB"
+      ],
+      "resource_ids": [
+        "designing-interference-immune-doppler-tolerant-waveforms-for-radar-systems"
+      ],
+      "status": "published-resource; technical validation and rights review may still be required"
+    },
+    {
+      "id": "designing-sets-of-binary-sequences-for-mimo-radar-systems",
+      "title": "Designing Sets of Binary Sequences for MIMO Radar Systems",
+      "summary": "MATLAB tools for designing and evaluating binary/discrete-phase sequence sets for MIMO radar, with attention to PSL and inter-symbol leakage.",
+      "project_type": "research-software",
+      "research_directions": [
+        "MIMO radar",
+        "Waveform design",
+        "Binary sequence design"
+      ],
+      "technologies": [
+        "MATLAB",
+        "MIMO radar"
+      ],
+      "resource_ids": [
+        "designing-sets-of-binary-sequences-for-mimo-radar-systems"
+      ],
+      "status": "published-resource; technical validation and rights review may still be required"
+    },
+    {
+      "id": "evolutionary-approaches-for-4d-radar-beampattern-shaping-in-spectrally-dense-environments",
+      "title": "Evolutionary Approaches for 4D Radar Beampattern Shaping in Spectrally Dense Environments",
+      "summary": "Simulation code applying GA, PSO, simulated annealing and CMA-ES to 4D radar beampattern shaping in spectrally dense environments, with spatial/spectral objectives and comparison data.",
+      "project_type": "research-software",
+      "research_directions": [
+        "MIMO and 4D imaging",
+        "Beampattern design",
+        "Spectrum coexistence",
+        "Optimization"
+      ],
+      "technologies": [
+        "MATLAB",
+        "GA",
+        "PSO",
+        "SA",
+        "CMA-ES"
+      ],
+      "resource_ids": [
+        "evolutionary-approaches-for-4d-radar-beampattern-shaping-in-spectrally-dense-environments"
+      ],
+      "status": "published-resource; technical validation and rights review may still be required"
+    },
+    {
+      "id": "gui-siso-waveform-optimization-tool",
+      "title": "GUI SISO Waveform Optimization Tool",
+      "summary": "MATLAB graphical interface for optimizing single-input single-output waveforms under continuous-phase (CPM) and discrete-phase (DPM) constraints, with PSL/ISL objectives.",
+      "project_type": "research-software",
+      "research_directions": [
+        "Waveform design",
+        "Sidelobe reduction",
+        "Sequence optimization"
+      ],
+      "technologies": [
+        "MATLAB",
+        "MATLAB GUI"
+      ],
+      "resource_ids": [
+        "gui-siso-waveform-optimization-tool"
+      ],
+      "status": "published-resource; technical validation and rights review may still be required"
+    },
+    {
+      "id": "generalized-waveform-design-for-sidelobe-reduction-in-mimo-radar-systems",
+      "title": "Generalized Waveform Design for Sidelobe Reduction in MIMO Radar Systems",
+      "summary": "MATLAB implementations of BSUM-based phase-only waveform design for reducing auto- and cross-correlation sidelobes using discrete- and continuous-phase variants.",
+      "project_type": "research-software",
+      "research_directions": [
+        "Waveform design",
+        "MIMO radar",
+        "Sidelobe reduction",
+        "Sequence optimization"
+      ],
+      "technologies": [
+        "MATLAB",
+        "BSUM optimization"
+      ],
+      "resource_ids": [
+        "generalized-waveform-design-for-sidelobe-reduction-in-mimo-radar-systems"
+      ],
+      "status": "published-resource; technical validation and rights review may still be required"
+    },
+    {
+      "id": "sparc-mmwave-radar-studio",
+      "title": "SPARC mmWave Radar Studio — TI mmWave Configuration App",
+      "summary": "Python application for configuring and working with TI mmWave radar platforms. The supplied README describes a packaged application architecture, configuration editing and radar application workflow.",
+      "project_type": "application",
+      "research_directions": [
+        "MIMO and 4D imaging",
+        "mmWave radar",
+        "Radar prototyping"
+      ],
+      "technologies": [
+        "Python",
+        "TI mmWave radar",
+        "UART",
+        "PyQt"
+      ],
+      "resource_ids": [
+        "sparc-mmwave-radar-studio"
+      ],
+      "status": "published-resource; technical validation and rights review may still be required"
+    },
+    {
+      "id": "radar-vital-signs-python",
+      "title": "Radar-Based Vital Signs Estimation (Python)",
+      "summary": "Python code related to processing radar data and estimating heart rate and breathing rate. The supplied README specifies Infineon RadarSDK and its Python wheels.",
+      "project_type": "research-software",
+      "research_directions": [
+        "Vital sign monitoring and health care",
+        "Radar signal processing"
+      ],
+      "technologies": [
+        "Python",
+        "Infineon RadarSDK",
+        "BGT60LTR11AIP"
+      ],
+      "resource_ids": [
+        "radar-vital-signs-python"
+      ],
+      "status": "published-resource; technical validation and rights review may still be required"
+    },
+    {
+      "id": "usrp-spectrum-analyzer",
+      "title": "USRP-Based Spectrum Analyzer",
+      "summary": "Qt/C++ spectrum analyzer for Ettus USRP devices with real-time oscilloscope, spectrum and waterfall displays, device control, FFT analysis, window functions, peak hold and averaging, as described in the supplied README.",
+      "project_type": "application",
+      "research_directions": [
+        "Software-defined radio",
+        "Radar prototyping",
+        "RF measurement"
+      ],
+      "technologies": [
+        "C++",
+        "Qt",
+        "USRP B200/B210",
+        "UHD",
+        "FFTW"
+      ],
+      "resource_ids": [
+        "usrp-spectrum-analyzer"
+      ],
+      "status": "published-resource; technical validation and rights review may still be required"
+    }
+  ]
+}

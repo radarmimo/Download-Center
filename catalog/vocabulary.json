@@ -1,0 +1,50 @@
+{
+  "research_directions": [
+    "Waveform design",
+    "MIMO and 4D imaging",
+    "Vital sign monitoring and health care",
+    "ISAC and 5G/6G",
+    "Automotive radar",
+    "Radar signal processing",
+    "Spectrum coexistence",
+    "Antenna arrays",
+    "Software-defined radio",
+    "Radar prototyping"
+  ],
+  "technologies": [
+    "MATLAB",
+    "Python",
+    "C++",
+    "Qt",
+    "ROS2",
+    "USRP",
+    "SDR",
+    "TI mmWave",
+    "Infineon RadarSDK",
+    "STM32",
+    "FPGA",
+    "PCB",
+    "Antenna array",
+    "mmWave MIMO radar"
+  ],
+  "resource_kinds": [
+    "research-code",
+    "software-application",
+    "firmware",
+    "pcb-design",
+    "dataset",
+    "documentation",
+    "course",
+    "tutorial",
+    "talk",
+    "publication",
+    "hardware-design",
+    "complete-system"
+  ],
+  "licensing_status": [
+    "existing-licence",
+    "cleared-academic",
+    "pending-clearance",
+    "third-party-restrictions"
+  ]
+}

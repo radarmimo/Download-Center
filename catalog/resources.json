@@ -1,0 +1,615 @@
+{
+  "catalogue_version": "1.0.0",
+  "repository": "radarmimo/Download-Center",
+  "description": "Project- and resource-centric catalogue for RadarMIMO research software, hardware, courses, tutorials, talks and research outputs.",
+  "licensing_policy_file": "LICENSING-POLICY.md",
+  "resources": [
+    {
+      "id": "coordinate-descent-framework-for-low-psl-isl-sequence-design",
+      "title": "Coordinate-Descent Framework for Low-PSL/ISL Sequence Design",
+      "kind": "research-code",
+      "source_path": "MATLAB/A coordinate-descent framework to design low PSL-ISL sequences",
+      "summary": "MATLAB implementation of coordinate-descent methods for designing constant-modulus and discrete-phase sequences with low peak and integrated sidelobes.",
+      "research_directions": [
+        "Radar waveform design",
+        "Sequence design",
+        "Radar signal processing"
+      ],
+      "technologies": [
+        "MATLAB"
+      ],
+      "resource_types": [
+        "Research code",
+        "Simulation",
+        "Reproducibility package"
+      ],
+      "publication": "A Coordinate-Descent Framework to Design Low PSL/ISL Sequences, IEEE Transactions on Signal Processing, 2017. DOI not stated in this README.",
+      "usage": "Run FigTSP2017.m to reproduce the figures. Functions include cpm.m, lpCPM.m, dpm.m and lpDPM.m.",
+      "licensing": {
+        "existing_notice": "Existing BSD-style terms with an advertising acknowledgement clause",
+        "academic_use": "Proposed free academic and non-commercial research access; pending rights and institutional clearance unless an explicit existing licence grants it.",
+        "commercial_use": "Subject to the exact existing terms; obtain legal review before commercial reuse.",
+        "ip_clearance": "Terms are present in README; review exact wording before assigning a standard SPDX identifier.",
+        "attribution": "Required; cite associated publication and acknowledge contributors."
+      },
+      "review_notes": "Publication DOI absent from README; confirm bibliographic metadata.",
+      "release_status": "approved-existing-licence"
+    },
+    {
+      "id": "antenna-array-and-waveform-design-for-4d-imaging-mmwave-mimo-radar-sensors",
+      "title": "Antenna Array and Waveform Design for 4D-Imaging mmWave MIMO Radar Sensors",
+      "kind": "research-code",
+      "source_path": "MATLAB/Antenna_Array_and_Waveform_Design_for_ 4DImaging_mmWave_MIMO_Radar_Sensors",
+      "summary": "MATLAB functions for antenna-array and waveform design for 4D imaging using mmWave MIMO radar sensors.",
+      "research_directions": [
+        "MIMO and 4D imaging",
+        "Waveform design",
+        "Antenna arrays",
+        "mmWave radar"
+      ],
+      "technologies": [
+        "MATLAB",
+        "mmWave MIMO radar (application domain)"
+      ],
+      "resource_types": [
+        "Research code",
+        "Simulation"
+      ],
+      "publication": "Antenna Array and Waveform Design for 4D Imaging mmWave MIMO Radar Sensors, IEEE Transactions on Aerospace and Electronic Systems. DOI: 10.1109/TAES.2023.10363411.",
+      "usage": "README identifies antennaArrayDesign.m as a key function. Detailed run instructions are not provided.",
+      "licensing": {
+        "existing_notice": "Copyright notice only; no complete permission terms found",
+        "academic_use": "Proposed free academic and non-commercial research access; pending rights and institutional clearance unless an explicit existing licence grants it.",
+        "commercial_use": "Permission required until an explicit licence is approved.",
+        "ip_clearance": "Pending rights-holder / University clearance",
+        "attribution": "Required; cite associated publication and acknowledge contributors."
+      },
+      "review_notes": "Folder name contains an extra space; normalize only during a planned migration, preserving redirects/old links.",
+      "release_status": "hold-pending-clearance"
+    },
+    {
+      "id": "beampattern-shaping-in-4d-imaging-automotive-mimo-radars",
+      "title": "Beampattern Shaping in 4D-Imaging Automotive MIMO Radars",
+      "kind": "research-code",
+      "source_path": "MATLAB/Beampattern_Shaping_in_4D_Imaging_Automotive_MIMO_Radars",
+      "summary": "MATLAB code for simulating and evaluating beampattern-shaping methods in automotive MIMO radar systems for 4D imaging, including reproduction of paper results and figures.",
+      "research_directions": [
+        "MIMO and 4D imaging",
+        "Automotive radar",
+        "Beampattern design"
+      ],
+      "technologies": [
+        "MATLAB",
+        "MIMO radar"
+      ],
+      "resource_types": [
+        "Research code",
+        "Simulation",
+        "Reproducibility package"
+      ],
+      "publication": "Beampattern Shaping in 4D-Imaging Automotive MIMO Radars, IEEE Transactions on Radar Systems. DOI: 10.1109/TRS.2024.3443301.",
+      "usage": "README describes result/figure reproduction but the exact run script should be confirmed from the folder contents.",
+      "licensing": {
+        "existing_notice": "Copyright notice only; no complete permission terms found",
+        "academic_use": "Proposed free academic and non-commercial research access; pending rights and institutional clearance unless an explicit existing licence grants it.",
+        "commercial_use": "Permission required until an explicit licence is approved.",
+        "ip_clearance": "Pending rights-holder / University clearance",
+        "attribution": "Required; cite associated publication and acknowledge contributors."
+      },
+      "review_notes": "Inspect subfolders and main scripts to identify the canonical entry point.",
+      "release_status": "hold-pending-clearance"
+    },
+    {
+      "id": "designing-interference-immune-doppler-tolerant-waveforms-for-radar-systems",
+      "title": "Designing Interference-Immune Doppler-Tolerant Waveforms for Radar Systems",
+      "kind": "research-code",
+      "source_path": "MATLAB/Designing Interference-Immune Doppler-Tolerant Waveforms for Radar Systems",
+      "summary": "MATLAB implementation of a majorization-minimization waveform design method combining Doppler tolerance with interference-immune properties, using PSL/ISL cost functions.",
+      "research_directions": [
+        "Waveform design",
+        "Doppler-tolerant radar",
+        "Interference mitigation"
+      ],
+      "technologies": [
+        "MATLAB"
+      ],
+      "resource_types": [
+        "Research code",
+        "Simulation"
+      ],
+      "publication": "README lists IEEE Transactions on Aerospace and Electronic Systems and DOI 10.1109/TAES.2022.9928573.",
+      "usage": "README identifies PECS.m as the main implementation.",
+      "licensing": {
+        "existing_notice": "Copyright notice for Robin Amar; no complete permission terms found",
+        "academic_use": "Proposed free academic and non-commercial research access; pending rights and institutional clearance unless an explicit existing licence grants it.",
+        "commercial_use": "Permission required until an explicit licence is approved.",
+        "ip_clearance": "Pending co-author / rights-holder and University clearance",
+        "attribution": "Required; cite associated publication and acknowledge contributors."
+      },
+      "review_notes": "The DOI shown here is also used in another repository README for a different paper. Verify this citation before publishing; do not silently correct it.",
+      "release_status": "hold-pending-clearance"
+    },
+    {
+      "id": "designing-sets-of-binary-sequences-for-mimo-radar-systems",
+      "title": "Designing Sets of Binary Sequences for MIMO Radar Systems",
+      "kind": "research-code",
+      "source_path": "MATLAB/Designing Sets of Binary Sequences for MIMO Radar Systems",
+      "summary": "MATLAB tools for designing and evaluating binary/discrete-phase sequence sets for MIMO radar, with attention to PSL and inter-symbol leakage.",
+      "research_directions": [
+        "MIMO radar",
+        "Waveform design",
+        "Binary sequence design"
+      ],
+      "technologies": [
+        "MATLAB",
+        "MIMO radar"
+      ],
+      "resource_types": [
+        "Research code",
+        "Simulation",
+        "Reproducibility package"
+      ],
+      "publication": "Designing Sets of Binary Sequences for MIMO Radar Systems, IEEE Transactions on Radar Systems. DOI: 10.1109/TRS.2019.8706639.",
+      "usage": "README identifies dpmMIMO.m in the main functions folder.",
+      "licensing": {
+        "existing_notice": "Copyright notice only; no complete permission terms found",
+        "academic_use": "Proposed free academic and non-commercial research access; pending rights and institutional clearance unless an explicit existing licence grants it.",
+        "commercial_use": "Permission required until an explicit licence is approved.",
+        "ip_clearance": "Pending rights-holder / University clearance",
+        "attribution": "Required; cite associated publication and acknowledge contributors."
+      },
+      "review_notes": "README refers to 'binary sequences' while describing discrete-phase sequences; clarify terminology for catalogue copy.",
+      "release_status": "approved-existing-licence"
+    },
+    {
+      "id": "evolutionary-approaches-for-4d-radar-beampattern-shaping-in-spectrally-dense-environments",
+      "title": "Evolutionary Approaches for 4D Radar Beampattern Shaping in Spectrally Dense Environments",
+      "kind": "research-code",
+      "source_path": "MATLAB/Evolutionary_Approaches_for_4D_Radar_Beampattern_Shaping_in_Spectrally_Dense_Environment",
+      "summary": "Simulation code applying GA, PSO, simulated annealing and CMA-ES to 4D radar beampattern shaping in spectrally dense environments, with spatial/spectral objectives and comparison data.",
+      "research_directions": [
+        "MIMO and 4D imaging",
+        "Beampattern design",
+        "Spectrum coexistence",
+        "Optimization"
+      ],
+      "technologies": [
+        "MATLAB",
+        "GA",
+        "PSO",
+        "SA",
+        "CMA-ES"
+      ],
+      "resource_types": [
+        "Research code",
+        "Simulation",
+        "Comparison data",
+        "Reproducibility package"
+      ],
+      "publication": "M. Dorvash et al., Evolutionary Approaches for 4D Radar Beampattern Shaping in Spectrally Dense Environment, EUSIPCO 2024, pp. 2417–2421. DOI: 10.23919/EUSIPCO63174.2024.10714962.",
+      "usage": "README says to run Results.m in the result folder. Requires MATLAB and Optimization Toolbox.",
+      "licensing": {
+        "existing_notice": "No licence statement found in README",
+        "academic_use": "Proposed free academic and non-commercial research access; pending rights and institutional clearance unless an explicit existing licence grants it.",
+        "commercial_use": "Permission required until an explicit licence is approved.",
+        "ip_clearance": "Pending authors / rights-holder and University clearance",
+        "attribution": "Required; cite associated publication and acknowledge contributors."
+      },
+      "review_notes": "README also references comparison papers/data; ensure attribution and reuse terms are documented.",
+      "release_status": "hold-pending-clearance"
+    },
+    {
+      "id": "gui-siso-waveform-optimization-tool",
+      "title": "GUI SISO Waveform Optimization Tool",
+      "kind": "research-code",
+      "source_path": "MATLAB/GUI SISO",
+      "summary": "MATLAB graphical interface for optimizing single-input single-output waveforms under continuous-phase (CPM) and discrete-phase (DPM) constraints, with PSL/ISL objectives.",
+      "research_directions": [
+        "Waveform design",
+        "Sidelobe reduction",
+        "Sequence optimization"
+      ],
+      "technologies": [
+        "MATLAB",
+        "MATLAB GUI"
+      ],
+      "resource_types": [
+        "Software application",
+        "Research tool"
+      ],
+      "publication": "README points to A Coordinate-Descent Framework to Design Low PSL/ISL Sequences, IEEE Transactions on Signal Processing, 2017. DOI: 10.1109/TSP.2017.2723354.",
+      "usage": "README instructs users to run mSISO.m. Configure algorithm, initial sequence and parameters; view optimized waveform and PSL/ISL metrics.",
+      "licensing": {
+        "existing_notice": "MIT-style permission text included in README",
+        "academic_use": "Proposed free academic and non-commercial research access; pending rights and institutional clearance unless an explicit existing licence grants it.",
+        "commercial_use": "Subject to the exact existing terms; obtain legal review before commercial reuse.",
+        "ip_clearance": "Existing broad permission; verify the exact licence text and any University ownership constraints.",
+        "attribution": "Required; cite associated publication and acknowledge contributors."
+      },
+      "review_notes": "Check whether mSISO.m exists in the package and whether GUI assets/dependencies are all included.",
+      "release_status": "approved-existing-licence"
+    },
+    {
+      "id": "generalized-waveform-design-for-sidelobe-reduction-in-mimo-radar-systems",
+      "title": "Generalized Waveform Design for Sidelobe Reduction in MIMO Radar Systems",
+      "kind": "research-code",
+      "source_path": "MATLAB/Generalized waveform design for sidelobe reduction in MIMO radar systems",
+      "summary": "MATLAB implementations of BSUM-based phase-only waveform design for reducing auto- and cross-correlation sidelobes using discrete- and continuous-phase variants.",
+      "research_directions": [
+        "Waveform design",
+        "MIMO radar",
+        "Sidelobe reduction",
+        "Sequence optimization"
+      ],
+      "technologies": [
+        "MATLAB",
+        "BSUM optimization"
+      ],
+      "resource_types": [
+        "Research code",
+        "Simulation",
+        "Reproducibility package"
+      ],
+      "publication": "E. Raei, M. Alaee-Kerahroodi et al., Generalized Waveform Design for Sidelobe Reduction in MIMO Radar Systems, Signal Processing, 2022. DOI: 10.1016/j.sigpro.2022.108914.",
+      "usage": "README identifies WeBEST_d_1file.m, WeBEST_e_1file.m and WeBEST_v_1file.m for discrete, continuous, and continuous-phase with gradient variants.",
+      "licensing": {
+        "existing_notice": "No licence statement found in README",
+        "academic_use": "Proposed free academic and non-commercial research access; pending rights and institutional clearance unless an explicit existing licence grants it.",
+        "commercial_use": "Permission required until an explicit licence is approved.",
+        "ip_clearance": "Pending authors / rights-holder and University clearance",
+        "attribution": "Required; cite associated publication and acknowledge contributors."
+      },
+      "review_notes": "README spelling/terminology cleanup needed (e.g. 'continous'); preserve technical meaning.",
+      "release_status": "hold-pending-clearance"
+    },
+    {
+      "id": "sparc-mmwave-radar-studio",
+      "title": "SPARC mmWave Radar Studio — TI mmWave Configuration App",
+      "kind": "software-application",
+      "source_path": "Python/Sensor_cfg_TI_mmWave_App",
+      "summary": "Python application for configuring and working with TI mmWave radar platforms. The supplied README describes a packaged application architecture, configuration editing and radar application workflow.",
+      "research_directions": [
+        "MIMO and 4D imaging",
+        "mmWave radar",
+        "Radar prototyping"
+      ],
+      "technologies": [
+        "Python",
+        "TI mmWave radar",
+        "UART",
+        "PyQt"
+      ],
+      "resource_types": [
+        "Software application",
+        "Source code",
+        "Radar configuration tool"
+      ],
+      "publication": "",
+      "usage": "See the project's README.md, requirements.txt, and ARCHITECTURE.md. The README documents a Windows virtual-environment setup and launching with python main.py.",
+      "licensing": {
+        "existing_notice": "No clear complete licence grant identified in the supplied README during this pass.",
+        "academic_use": "Proposed free academic and non-commercial research access; pending rights and institutional clearance.",
+        "commercial_use": "Permission required until an explicit licence is approved.",
+        "ip_clearance": "Pending review of authorship, University ownership, third-party packages and any TI SDK/API conditions.",
+        "attribution": "To be defined after contributor and rights review."
+      },
+      "review_notes": "Check bundled log/cache files removed during cleanup; validate Python version and dependencies; document supported TI boards and firmware.",
+      "release_status": "hold-pending-clearance"
+    },
+    {
+      "id": "radar-vital-signs-python",
+      "title": "Radar-Based Vital Signs Estimation (Python)",
+      "kind": "research-code",
+      "source_path": "Python/VitalSigns",
+      "summary": "Python code related to processing radar data and estimating heart rate and breathing rate. The supplied README specifies Infineon RadarSDK and its Python wheels.",
+      "research_directions": [
+        "Vital sign monitoring and health care",
+        "Radar signal processing"
+      ],
+      "technologies": [
+        "Python",
+        "Infineon RadarSDK",
+        "BGT60LTR11AIP"
+      ],
+      "resource_types": [
+        "Research code",
+        "Signal processing"
+      ],
+      "publication": "",
+      "usage": "The README specifies installing Infineon RadarSDK and its python_wheels package; it states that Python 3.12 was tested.",
+      "licensing": {
+        "existing_notice": "README contains a copyright heading but the supplied text does not establish a complete permission grant.",
+        "academic_use": "Proposed free academic and non-commercial research access; pending rights and institutional clearance.",
+        "commercial_use": "Permission required until an explicit licence is approved.",
+        "ip_clearance": "Pending authorship, University ownership and third-party SDK/dependency review.",
+        "attribution": "To be confirmed with the code authors."
+      },
+      "review_notes": "The source folder contains Python bytecode artifacts which were excluded. Add exact execution instructions, sensor compatibility and tested SDK version.",
+      "release_status": "approved-existing-licence"
+    },
+    {
+      "id": "usrp-spectrum-analyzer",
+      "title": "USRP-Based Spectrum Analyzer",
+      "kind": "software-application",
+      "source_path": "Qt C++/Spectrum_Analyzer",
+      "summary": "Qt/C++ spectrum analyzer for Ettus USRP devices with real-time oscilloscope, spectrum and waterfall displays, device control, FFT analysis, window functions, peak hold and averaging, as described in the supplied README.",
+      "research_directions": [
+        "Software-defined radio",
+        "Radar prototyping",
+        "RF measurement"
+      ],
+      "technologies": [
+        "C++",
+        "Qt",
+        "USRP B200/B210",
+        "UHD",
+        "FFTW"
+      ],
+      "resource_types": [
+        "Software application",
+        "Source code",
+        "SDR tool"
+      ],
+      "publication": "",
+      "usage": "README lists Linux prerequisites including qtbase5-dev, libuhd-dev, libfftw3-dev and cmake.",
+      "licensing": {
+        "existing_notice": "README includes a redistribution/attribution notice and BSD-style conditions; preserve the complete original notice in the source package.",
+        "academic_use": "Free use subject to the existing stated terms and confirmation of rights.",
+        "commercial_use": "Review exact included terms and rights before commercial redistribution.",
+        "ip_clearance": "Review any third-party components and confirm ownership/University clearance.",
+        "attribution": "README specifies attribution to Mohammad Alaee / RadarMIMO."
+      },
+      "review_notes": "The C++ source is supplied as a nested ZIP. Consider unpacking into a documented source folder in a later revision; verify full licence text.",
+      "release_status": "approved-existing-licence"
+    },
+    {
+      "id": "advanced-waveform-design-and-optimization-techniques-erad-2024",
+      "title": "Advanced Waveform Design and Optimization Techniques — ERAD 2024",
+      "kind": "course",
+      "source_path": "Short Courses/ERAD2024",
+      "summary": "Short course on waveform design and optimization for pulse compression in weather radar, including practical code and course slides.",
+      "research_directions": [
+        "Radar signal processing",
+        "Waveform design",
+        "MIMO and 4D imaging"
+      ],
+      "technologies": [
+        "MATLAB"
+      ],
+      "resource_types": [
+        "Course material",
+        "Slides",
+        "Code and exercises"
+      ],
+      "publication": "",
+      "usage": "See the README in the source folder for course description and available materials.",
+      "licensing": {
+        "existing_notice": "Check notices in individual slides, code and supporting files; no blanket licence is assigned by this catalogue.",
+        "academic_use": "Proposed free academic/educational access subject to presenter, institutional, funder and third-party rights clearance.",
+        "commercial_use": "Permission required for commercial training or redistribution unless separately licensed.",
+        "ip_clearance": "Pending review of all contributors, presentation materials, code and third-party content.",
+        "attribution": "Credit the course presenters and cite source materials as indicated in the course README."
+      },
+      "review_notes": "Review individual slide decks and code for reuse permissions before publishing a blanket download permission.",
+      "release_status": "hold-pending-clearance"
+    },
+    {
+      "id": "radar-waveform-optimization-mastery-eumw-2024",
+      "title": "Radar Waveform Optimization Mastery — EuMW 2024",
+      "kind": "course",
+      "source_path": "Short Courses/EuMW2024 SC04",
+      "summary": "Short course covering radar waveform types, MIMO radar, waveform optimization and 4D-imaging MIMO radar.",
+      "research_directions": [
+        "Radar signal processing",
+        "Waveform design",
+        "MIMO and 4D imaging"
+      ],
+      "technologies": [
+        "PDF; MATLAB"
+      ],
+      "resource_types": [
+        "Course material",
+        "Slides",
+        "Code and exercises"
+      ],
+      "publication": "",
+      "usage": "See the README in the source folder for course description and available materials.",
+      "licensing": {
+        "existing_notice": "Check notices in individual slides, code and supporting files; no blanket licence is assigned by this catalogue.",
+        "academic_use": "Proposed free academic/educational access subject to presenter, institutional, funder and third-party rights clearance.",
+        "commercial_use": "Permission required for commercial training or redistribution unless separately licensed.",
+        "ip_clearance": "Pending review of all contributors, presentation materials, code and third-party content.",
+        "attribution": "Credit the course presenters and cite source materials as indicated in the course README."
+      },
+      "review_notes": "Review individual slide decks and code for reuse permissions before publishing a blanket download permission.",
+      "release_status": "hold-pending-clearance"
+    },
+    {
+      "id": "radar-signal-processing-mastery-ieee-sps-2024",
+      "title": "Radar Signal Processing Mastery — IEEE SPS 2024",
+      "kind": "course",
+      "source_path": "Short Courses/IEEE SPS 2024 - Radar Signal Processing Mastery",
+      "summary": "Short course materials combining radar signal-processing theory and hands-on applications with mmWave MIMO radar sensors.",
+      "research_directions": [
+        "Radar signal processing",
+        "Waveform design",
+        "MIMO and 4D imaging"
+      ],
+      "technologies": [
+        "MATLAB; Python; TI mmWave"
+      ],
+      "resource_types": [
+        "Course material",
+        "Slides",
+        "Code and exercises"
+      ],
+      "publication": "",
+      "usage": "See the README in the source folder for course description and available materials.",
+      "licensing": {
+        "existing_notice": "Check notices in individual slides, code and supporting files; no blanket licence is assigned by this catalogue.",
+        "academic_use": "Proposed free academic/educational access subject to presenter, institutional, funder and third-party rights clearance.",
+        "commercial_use": "Permission required for commercial training or redistribution unless separately licensed.",
+        "ip_clearance": "Pending review of all contributors, presentation materials, code and third-party content.",
+        "attribution": "Credit the course presenters and cite source materials as indicated in the course README."
+      },
+      "review_notes": "Review individual slide decks and code for reuse permissions before publishing a blanket download permission.",
+      "release_status": "hold-pending-clearance"
+    },
+    {
+      "id": "radar-conference-talk-2020",
+      "title": "Radar Conference Talk — 2020",
+      "kind": "talk",
+      "source_path": "Talks/Radar2020.ir",
+      "summary": "Presentation slides from a radar-related talk; consult the PDF for the specific title and event details.",
+      "research_directions": [
+        "Radar research"
+      ],
+      "technologies": [],
+      "resource_types": [
+        "Presentation",
+        "Talk"
+      ],
+      "publication": "",
+      "usage": "Open the PDF in the source folder.",
+      "licensing": {
+        "existing_notice": "No blanket licence assigned; presentation content may include third-party material.",
+        "academic_use": "Free academic access only after checking presentation and third-party rights.",
+        "commercial_use": "Permission required.",
+        "ip_clearance": "Pending review.",
+        "attribution": "Credit the presenter and event as stated in the PDF."
+      },
+      "review_notes": "Extract exact talk title, event and date from each PDF cover before publishing catalogue cards.",
+      "release_status": "hold-pending-clearance"
+    },
+    {
+      "id": "radar-conference-talk-2021",
+      "title": "Radar Conference Talk — 2021",
+      "kind": "talk",
+      "source_path": "Talks/Radar2021.ir",
+      "summary": "Presentation slides from a radar-related talk; consult the PDF for the specific title and event details.",
+      "research_directions": [
+        "Radar research"
+      ],
+      "technologies": [],
+      "resource_types": [
+        "Presentation",
+        "Talk"
+      ],
+      "publication": "",
+      "usage": "Open the PDF in the source folder.",
+      "licensing": {
+        "existing_notice": "No blanket licence assigned; presentation content may include third-party material.",
+        "academic_use": "Free academic access only after checking presentation and third-party rights.",
+        "commercial_use": "Permission required.",
+        "ip_clearance": "Pending review.",
+        "attribution": "Credit the presenter and event as stated in the PDF."
+      },
+      "review_notes": "Extract exact talk title, event and date from each PDF cover before publishing catalogue cards.",
+      "release_status": "hold-pending-clearance"
+    },
+    {
+      "id": "radar-conference-talk-2024",
+      "title": "Radar Conference Talk — 2024",
+      "kind": "talk",
+      "source_path": "Talks/Radar2024.ir",
+      "summary": "Presentation slides from a radar-related talk; consult the PDF for the specific title and event details.",
+      "research_directions": [
+        "Radar research"
+      ],
+      "technologies": [],
+      "resource_types": [
+        "Presentation",
+        "Talk"
+      ],
+      "publication": "",
+      "usage": "Open the PDF in the source folder.",
+      "licensing": {
+        "existing_notice": "No blanket licence assigned; presentation content may include third-party material.",
+        "academic_use": "Free academic access only after checking presentation and third-party rights.",
+        "commercial_use": "Permission required.",
+        "ip_clearance": "Pending review.",
+        "attribution": "Credit the presenter and event as stated in the PDF."
+      },
+      "review_notes": "Extract exact talk title, event and date from each PDF cover before publishing catalogue cards.",
+      "release_status": "hold-pending-clearance"
+    },
+    {
+      "id": "eusipco-2022-tutorial",
+      "title": "EUSIPCO 2022 Tutorial",
+      "kind": "tutorial",
+      "source_path": "Tutorials/EUSIPCO2022",
+      "summary": "Radar tutorial presentation material; consult the PDF for the exact topic and scope.",
+      "research_directions": [
+        "Radar signal processing"
+      ],
+      "technologies": [],
+      "resource_types": [
+        "Tutorial",
+        "Presentation"
+      ],
+      "publication": "",
+      "usage": "Open the PDF in the source folder.",
+      "licensing": {
+        "existing_notice": "No blanket licence assigned; review third-party material and event terms.",
+        "academic_use": "Free academic/educational access subject to rights clearance.",
+        "commercial_use": "Permission required.",
+        "ip_clearance": "Pending review.",
+        "attribution": "Credit the tutorial authors and event as stated in the PDF."
+      },
+      "review_notes": "Extract exact tutorial title, presenters and event details from the PDF cover.",
+      "release_status": "hold-pending-clearance"
+    },
+    {
+      "id": "irs-2020-tutorial",
+      "title": "IRS 2020 Tutorial",
+      "kind": "tutorial",
+      "source_path": "Tutorials/IRS2020",
+      "summary": "Radar tutorial presentation material; consult the PDF for the exact topic and scope.",
+      "research_directions": [
+        "Radar signal processing"
+      ],
+      "technologies": [],
+      "resource_types": [
+        "Tutorial",
+        "Presentation"
+      ],
+      "publication": "",
+      "usage": "Open the PDF in the source folder.",
+      "licensing": {
+        "existing_notice": "No blanket licence assigned; review third-party material and event terms.",
+        "academic_use": "Free academic/educational access subject to rights clearance.",
+        "commercial_use": "Permission required.",
+        "ip_clearance": "Pending review.",
+        "attribution": "Credit the tutorial authors and event as stated in the PDF."
+      },
+      "review_notes": "Extract exact tutorial title, presenters and event details from the PDF cover.",
+      "release_status": "hold-pending-clearance"
+    },
+    {
+      "id": "radarconf-2020-tutorial",
+      "title": "RadarConf 2020 Tutorial",
+      "kind": "tutorial",
+      "source_path": "Tutorials/Radarconf2020",
+      "summary": "Radar tutorial presentation material; consult the PDF for the exact topic and scope.",
+      "research_directions": [
+        "Radar signal processing"
+      ],
+      "technologies": [],
+      "resource_types": [
+        "Tutorial",
+        "Presentation"
+      ],
+      "publication": "",
+      "usage": "Open the PDF in the source folder.",
+      "licensing": {
+        "existing_notice": "No blanket licence assigned; review third-party material and event terms.",
+        "academic_use": "Free academic/educational access subject to rights clearance.",
+        "commercial_use": "Permission required.",
+        "ip_clearance": "Pending review.",
+        "attribution": "Credit the tutorial authors and event as stated in the PDF."
+      },
+      "review_notes": "Extract exact tutorial title, presenters and event details from the PDF cover.",
+      "release_status": "hold-pending-clearance"
+    }
+  ]
+}

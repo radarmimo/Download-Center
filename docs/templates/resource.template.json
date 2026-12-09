@@ -1,0 +1,22 @@
+{
+  "id": "unique-resource-slug",
+  "title": "Resource title",
+  "kind": "source-code | firmware | pcb-design | dataset | documentation | course | tutorial | talk",
+  "source_path": "relative/path/from/repository/root",
+  "summary": "What this resource contains and who it is for.",
+  "research_directions": [],
+  "technologies": [],
+  "resource_types": [],
+  "requirements": [],
+  "usage": "Link to or summarize setup and run instructions.",
+  "publication": "",
+  "version": "",
+  "contributors": [],
+  "licensing": {
+    "existing_notice": "Exact existing licence or notice",
+    "academic_use": "cleared-academic | pending-clearance",
+    "commercial_use": "Allowed under licence | Permission required",
+    "ip_clearance": "Cleared | Pending"
+  },
+  "review_notes": ""
+}
