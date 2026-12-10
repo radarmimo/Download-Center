@@ -6,7 +6,7 @@ This repository contains MATLAB code designed to assist in the design of antenna
 This code is part of the work described in the paper:  
 **"Antenna Array and Waveform Design for 4D Imaging mmWave MIMO Radar Sensors"**  
 Published in *IEEE Transactions on Aerospace and Electronic Systems*  
-DOI: [10.1109/TAES.2023.10363411](https://ieeexplore.ieee.org/document/10363411)
+DOI: [10.1109/TAES.2023.3343688](https://doi.org/10.1109/TAES.2023.3343688)
 
 ## 🚀 Overview
 
@@ -29,22 +29,9 @@ To reproduce the figures and results from the paper or research on the antenna a
 
 ---
 
-## 📥 License
+## Licence
 
-This code is released under the following license:
-
-**Copyright (c) 2024, Mohammad Alaee, Website: [https://radarmimo.com/](https://radarmimo.com/)**
-
-### License Terms:
-- Redistribution and use in source and binary forms, with or without modification, are permitted provided that the following conditions are met:
-  1. Redistributions of source code must retain the above copyright notice, this list of conditions, and the following disclaimer.
-  2. Redistributions in binary form must reproduce the above copyright notice, this list of conditions, and the following disclaimer in the documentation and/or other materials provided with the distribution.
-  3. All advertising materials mentioning features or use of this software must display the following acknowledgment:  
-     "This product includes software developed by Mohammad Alaee, [https://radarmimo.com/](https://radarmimo.com/)".
-
-**DISCLAIMER**: This software is provided "as is" without warranties of any kind. In no event shall the author be liable for any direct, indirect, incidental, special, exemplary, or consequential damages arising from the use of this software.
-
----
+These materials are covered by the repository-level `LICENSE` file: RadarMIMO Academic and Research Licence, Version 1.0. Please retain the licence and the project-specific attribution notices when using or redistributing the materials.
 
 ## ⚙️ Requirements
 
@@ -78,3 +65,18 @@ Contributions to improve or extend the functionality of the code are welcome. If
 ## 🌟 Acknowledgements
 
 Special thanks to all those who supported this work, and to the community contributing to radar signal processing research.
+
+
+## Related publications and research outputs
+
+The primary publication associated with this code is the IEEE Transactions on Aerospace and Electronic Systems paper listed above. The following publications are related outputs from the broader 4D-imaging MIMO radar research line; they should not all be interpreted as direct descriptions of this particular code package.
+
+1. N. K. Sichani, M. Alaee-Kerahroodi, B. Shankar M. R., E. Mehrshahi, and S. A. Ghorashi, “Antenna Array and Waveform Design for 4D-Imaging mmWave MIMO Radar Sensors,” *IEEE Transactions on Aerospace and Electronic Systems*, vol. 60, no. 2, pp. 1848–1864, Apr. 2024. DOI: [10.1109/TAES.2023.3343688](https://doi.org/10.1109/TAES.2023.3343688).
+
+2. N. K. Sichani, M. Alaee-Kerahroodi, E. Raei, B. S. M. R., E. Mehrshahi, and S. A. Ghorashi, “MIMO Virtual Array Design for mmWave 4D-Imaging Radar Sensors,” *EUSIPCO 2023*, pp. 1569–1573. DOI: [10.23919/EUSIPCO58844.2023.10290050](https://doi.org/10.23919/EUSIPCO58844.2023.10290050).
+
+3. N. K. Sichani, M. Alaee-Kerahroodi, B. Shankar, E. Mehrshahi, and S. A. Ghorashi, “Waveform Design for 4D-Imaging mmWave PMCW MIMO Radars with Spectrum Compatibility,” *EuRAD 2023*, pp. 110–113. DOI: [10.23919/EuRAD58043.2023.10289319](https://doi.org/10.23919/EuRAD58043.2023.10289319).
+
+4. N. K. Sichani et al., “Waveform Selection for FMCW and PMCW 4D-Imaging Automotive Radar Sensors,” *IEEE Radar Conference (RadarConf23)*, pp. 1–6, 2023. DOI: [10.1109/RadarConf2351548.2023.10149733](https://doi.org/10.1109/RadarConf2351548.2023.10149733).
+
+When using the specific implementation in this folder, cite the primary IEEE TAES publication above. Cite other related works when discussing the corresponding research contributions.

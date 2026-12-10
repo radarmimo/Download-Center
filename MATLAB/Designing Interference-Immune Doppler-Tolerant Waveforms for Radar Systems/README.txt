@@ -26,22 +26,9 @@ The core function of the proposed waveform design method is contained in the **`
 
 Users interested in exploring the methodology further are encouraged to check out the code in this file.
 
-## 📥 License
+## Licence
 
-This code is released under the following license:
-
-**Copyright (c) 2022, Robin Amar**
-
-### License Terms:
-- Redistribution and use in source and binary forms, with or without modification, are permitted provided that the following conditions are met:
-  1. Redistributions of source code must retain the above copyright notice, this list of conditions, and the following disclaimer.
-  2. Redistributions in binary form must reproduce the above copyright notice, this list of conditions, and the following disclaimer in the documentation and/or other materials provided with the distribution.
-  3. All advertising materials mentioning features or use of this software must display the following acknowledgment:  
-     "This product includes software developed by Robin Amar".
-
-**DISCLAIMER**: This software is provided "as is" without warranties of any kind. In no event shall the author be liable for any direct, indirect, incidental, special, exemplary, or consequential damages arising from the use of this software.
-
----
+These materials are covered by the repository-level `LICENSE` file: RadarMIMO Academic and Research Licence, Version 1.0. Please retain the licence and the project-specific attribution notices when using or redistributing the materials.
 
 ## ⚙️ Requirements
 
